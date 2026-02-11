@@ -1,0 +1,6 @@
+numpy>=1.20
+scipy
+matplotlib
+pyrtlsdr          # یا از pip install rtlsdr
+pyyaml            # برای config.yaml
+tqdm              # progress bar
